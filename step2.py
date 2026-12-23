@@ -1,3 +1,5 @@
+#Show the memory problem
+
 from google import genai
 
 client= genai.Client()
