@@ -27,3 +27,13 @@ Notebook: `hf-agents-course/huggingface.ipynb` (Google Colab)
 - Two custom tools made with `@tool`: `get_weather(location)` and `get_time(location)`.
 - Uses Gemini through smolagents' OpenAIModel; the API key is read from Colab secrets, not stored in the notebook.
 - Made while completing Unit 1 of the Hugging Face Agents Course.
+
+## Food delivery agent with smolagents
+
+Notebook: `food_agent.ipynb` (Google Colab)
+
+- The same food delivery agent rebuilt with smolagents' CodeAgent, on Gemini through OpenAIModel.
+- Tools: `get_order_status(order_id)` and `cancel_order(order_id)`, made with `@tool`.
+- Guardrail: `cancel_order` asks the user to confirm, only cancels orders still being prepared, and remembers a "no" so the agent can't retry.
+- Tested: cancel on yes, no cancel on no, refusal for delivered or unknown orders.
+- The API key is read from Colab secrets, not stored in the notebook.
