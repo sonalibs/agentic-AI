@@ -17,3 +17,13 @@ source venv/bin/activate
 pip install -r requirements.txt
 export GEMINI_API_KEY="your-key-here"
 python agent.py
+```
+
+## Hugging Face Agents Course: weather and time agent
+
+Notebook: `hf-agents-course/huggingface.ipynb` (Google Colab)
+
+- Built with smolagents: a CodeAgent that writes and runs Python to decide which tool to call.
+- Two custom tools made with `@tool`: `get_weather(location)` and `get_time(location)`.
+- Uses Gemini through smolagents' OpenAIModel; the API key is read from Colab secrets, not stored in the notebook.
+- Made while completing Unit 1 of the Hugging Face Agents Course.
