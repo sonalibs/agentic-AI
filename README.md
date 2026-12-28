@@ -43,7 +43,7 @@ Notebook: `food_agent.ipynb` (Google Colab)
 Notebook: `refund_rag.ipynb` (Google Colab)
 
 - Answers refund questions using a small practice policy.
-- Uses Gemini embeddings and cosine similarity to find the closest rule.
-- Gemini answers using only that rule, with a fallback for questions it doesn't cover.
+- Uses Gemini embeddings and cosine similarity to find the 3 closest rules.
+- Gemini answers using only those rules, covers two-part questions, and has a fallback for what they don't cover.
 - Tested 4 cases: late, not late, the 30-minute boundary and an unrelated question.
 - A failed test exposed a missing policy rule, which I added.
