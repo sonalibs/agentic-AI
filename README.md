@@ -62,5 +62,5 @@ Notebook: `hf-agents-course/final_challenge.ipynb`
 
 - An agent on Gemini that answers GAIA-based questions using web search and a Wikipedia tool.
 - The agent was guessing because the built-in Wikipedia tool dropped tables, so I wrote `read_wikipedia` to keep them.
-- Scored 35% (7 of 20). I submitted 7 answers and all 7 were correct.
+- Best score: 45% (9 of 20 correct, all 20 attempted).
 - Limits: it cannot handle the video, image or file questions yet.
