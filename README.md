@@ -42,6 +42,24 @@ Notebook: `food_agent.ipynb` (Google Colab)
 
 Notebook: `refund_rag.ipynb` (Google Colab)
 
+- Tested 5 prompt injection cases (override, fake authority, off-topic, fake policy, forced answer). The check looks only at how each reply starts.
+
+## Guest retrieval agent
+
+Notebook: `hf-agents-course/guest_agent.ipynb`
+
+- A smolagents CodeAgent that looks up gala guests with a BM25 keyword search tool.
+- Tested: two guests found, and an unknown name answered as not found (one run each).
+
+## Hugging Face Agents Course final challenge
+
+Notebook: `hf-agents-course/final_challenge.ipynb`
+
+- An agent on Gemini that answers GAIA-based questions using web search and a Wikipedia tool.
+- The agent was guessing because the built-in Wikipedia tool dropped tables, so I wrote `read_wikipedia` to keep them.
+- Scored 35% (7 of 20). I submitted 7 answers and all 7 were correct.
+- Limits: it cannot handle the video, image or file questions yet.
+
 - Answers refund questions using a small practice policy.
 - Uses Gemini embeddings and cosine similarity to find the 3 closest rules.
 - Gemini answers using only those rules, covers two-part questions, and has a fallback for what they don't cover.
